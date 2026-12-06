@@ -1,5 +1,12 @@
 __pycache__/
 *.py[cod]
-*.backup
+
+/weylus
+/weylus.original
+/weylus-hover-only
+/weylus.hover-only
 *.hover-only
+
+*.backup
+*.original
 .DS_Store

@@ -1,0 +1,24 @@
+# Third-party notices
+
+## Weylus Community Edition
+
+This project is an independent patching utility and is not affiliated with,
+endorsed by, or sponsored by the Weylus or Weylus Community Edition maintainers.
+
+The Weylus Community Edition binary that this utility patches is a separate
+third-party work. Its upstream project identifies Weylus as licensed under
+GNU Affero General Public License v3 or later, with contributed work under
+the 3-Clause BSD License. See the upstream repository and its license files
+for the terms that apply to Weylus itself:
+
+- https://github.com/electronstudio/WeylusCommunityEdition
+- https://github.com/H-M-H/Weylus
+
+This repository does not include or redistribute the Weylus binary. The MIT
+license in this repository applies only to the original patcher, verification
+script, documentation, and other original materials in this repository. It
+does not replace, modify, or grant additional permissions under the license
+for Weylus or any other third-party component.
+
+If you redistribute a patched Weylus binary, review and comply with the
+upstream license and all applicable notices and source-code obligations.
