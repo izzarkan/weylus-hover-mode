@@ -17,6 +17,8 @@ The patch replaces 12 bytes at two file offsets in one exact binary:
 
 The patcher checks the entire input SHA256 **and** the expected bytes at both offsets. It refuses unknown builds. It writes a separate output file and never patches the input in place.
 
+Check the docs [here](docs/reverse-engineering.md)
+
 ## Requirements
 
 - Linux x86-64 Weylus Community Edition binary matching the tested SHA256 below
